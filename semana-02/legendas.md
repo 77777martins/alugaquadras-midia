@@ -18,8 +18,8 @@ No AlugaQuadras é R$ 0 por reserva: o PIX cai direto na sua chave. Você paga s
 [CTA]
 #alugaquadras #donodearena #gestaodearena #arenaesportiva #pix #beachtennis #futevolei #futebolsociety
 
-## Qua 16/12 10h — Reel `reel-preco-por-horario.mp4` (capa 1200 ms) — música: Boi Na Roda · Company Money (610163928639502)
-Cobre mais à noite e no fim de semana. 🌙
+## Qua 16/12 10h — Reel `reel-preco-por-horario-v2.mp4` (capa 1200 ms) — música: Boi Na Roda · Company Money (610163928639502)
+Ajuste os seus preços de acordo com os horários específicos de cada dia da semana. 🌙
 Com o preço por horário do AlugaQuadras, você cria as faixas e o cliente já vê o valor certo na hora de reservar.
 [CTA]
 *Dados do vídeo são de uma arena de demonstração.
